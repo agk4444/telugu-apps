@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Telugu AI Apps — Sanatana, Vemana, poems &amp; songs</title>
+<meta name="description" content="Four small Telugu apps on one page: ask the Sanatana Dharma textbook, ask Vemana's 572 poems, finish a poem, finish a song. All running on CPU.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%237a2e1d'/%3E%3Ctext x='32' y='45' font-size='34' text-anchor='middle' fill='%23faf6ee' font-family='serif'%3E%E0%B0%A4%E0%B1%86%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+<div class="page">
+  <header class="masthead">
+    <p class="eyebrow">Small models &middot; retrieval &middot; running on CPU</p>
+    <h1>తెలుగు AI</h1>
+    <p class="rule" aria-hidden="true"><span></span></p>
+    <p class="subtitle">Four Telugu apps in one place — ask the old books, and let small models write new poems and songs.</p>
+  </header>
+
+  <main>
+    <div class="cards">
+      <a class="card" href="https://sanatana.socialnews.xyz">
+        <span class="tile" aria-hidden="true">ॐ</span>
+        <span class="card-body">
+          <span class="card-title">Sanatana Dharma</span>
+          <span class="card-desc">Ask the 1916 textbook of Hindu religion and ethics. Answers come only from its pages, with the exact page cited.</span>
+          <span class="card-link">Ask the book &rarr;</span>
+        </span>
+      </a>
+
+      <a class="card" href="https://vemana.socialnews.xyz">
+        <span class="tile" aria-hidden="true">వే</span>
+        <span class="card-body">
+          <span class="card-title">Vemana</span>
+          <span class="card-desc">Ask about Vemana's 572 poems, meanings included. Answers in the language you ask in, with poem numbers.</span>
+          <span class="card-link">Ask the poems &rarr;</span>
+        </span>
+      </a>
+
+      <a class="card" href="https://poems.socialnews.xyz">
+        <span class="tile" aria-hidden="true">ప</span>
+        <span class="card-body">
+          <span class="card-title">Poems</span>
+          <span class="card-desc">Give the first line of a poem and a small model (278M) finishes it in Vemana's style — four lines, the closing refrain, and a meaning.</span>
+          <span class="card-link">Write a poem &rarr;</span>
+        </span>
+      </a>
+
+      <a class="card" href="https://songs.socialnews.xyz">
+        <span class="tile" aria-hidden="true">♪</span>
+        <span class="card-body">
+          <span class="card-title">Songs</span>
+          <span class="card-desc">Give the first line of a song and a small model (278M) writes the rest in film-song form — pallavi, rhyming stanzas, the refrain coming back.</span>
+          <span class="card-link">Write a song &rarr;</span>
+        </span>
+      </a>
+    </div>
+
+    <details class="how">
+      <summary>An honest note</summary>
+      <p>The two question-answering apps retrieve from the real books, so their answers are grounded in the text. The two writing apps invent new verse in the old forms — they do not quote poems or songs they have never seen word-for-word. Treat their poems and songs as new work, not as quotations.</p>
+    </details>
+  </main>
+
+  <footer>
+    <p>Sanatana &middot; Vemana &middot; Poems &middot; Songs — all four run on our own server, on CPU. Developed by AGK FIRE INC.</p>
+    <p>Models: <a href="https://huggingface.co/agk4444/telugu-poem-model">telugu-poem-model</a> &middot; <a href="https://huggingface.co/agk4444/telugu-song-model">telugu-song-model</a></p>
+  </footer>
+</div>
+</body>
+</html>
